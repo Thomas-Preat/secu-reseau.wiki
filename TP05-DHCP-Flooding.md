@@ -57,7 +57,7 @@ Le pool est saturé par des MAC aléatoires.
 ## 4) Analyse CPU + Wireshark
 
 * **CPU** : pic visible sur RT-01 lors du traitement des nombreuses requêtes.
-* **Wireshark** : rafales de `DHCP DISCOVER` avec MAC aléatoires.
+* **Wireshark** : rafales de `DHCP DISCOVER` avec MAC aléatoires. (Pas observable sur CML)
 
 ---
 
