@@ -21,13 +21,7 @@ La connectivité doit être fonctionnelle avant de lancer l’attaque.
 
 ---
 
-## 4. Capture Wireshark
-Démarrer une capture sur le lien entre RED-01 et SW-01.  
-Les paquets CDP périodiques de SW-01 devraient déjà apparaître.
-
----
-
-## 5. Reconnaissance CDP via Yersinia
+## 4. Reconnaissance CDP via Yersinia
 
 ```
 
