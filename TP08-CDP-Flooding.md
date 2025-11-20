@@ -116,4 +116,3 @@ no cdp enable
 
 ## Conclusion
 Le CDP Flooding montre qu’un protocole d’administration peut devenir une surface d’attaque si laissé activé sans nécessité. Désactiver CDP sur les ports non nécessaires suffit à neutraliser cette attaque.
-```
