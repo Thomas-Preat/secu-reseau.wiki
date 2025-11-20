@@ -3,15 +3,11 @@
 ## 1. Objectif
 Démontrer comment un équipement Cisco peut subir un Déni de Service en étant submergé par des paquets CDP falsifiés.
 
----
-
 ## 2. Rappel rapide sur CDP et l’attaque
 - CDP est activé par défaut sur les équipements Cisco et diffuse des informations détaillées sur les voisins.
 - Chaque paquet CDP reçu consomme CPU et mémoire.
 - Le CDP Flooding consiste à envoyer un grand nombre de paquets CDP falsifiés pour saturer la table CDP et épuiser les ressources du switch.
 - Résultat : ralentissements importants, instabilité, voire redémarrage.
-
----
 
 ## 3. Vérification de la connectivité (RED-01)
 
