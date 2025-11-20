@@ -1,4 +1,3 @@
-```markdown
 # Attaque CDP Flooding — Synthèse du TP
 
 ## 1. Objectif
