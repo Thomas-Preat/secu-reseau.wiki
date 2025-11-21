@@ -139,13 +139,7 @@ RED-01 peut joindre la passerelle → DAI valide ses ARP (car entrée DHCP légi
 
 ---
 
-## 5) ccc
-
-Non pertinent.
-
----
-
-## 6) Autorisation d’une machine en IP statique
+## 5) Autorisation d’une machine en IP statique
 
 ### Création d’une ARP ACL
 
@@ -161,14 +155,14 @@ end
 
 ---
 
-## 7) Rôle
+## 6) Rôle
 
 * ACL ARP : autorise IP/MAC statique.
 * Filtre appliqué au DAI : complète la base DHCP Snooping.
 
 ---
 
-## 8) Résultat
+## 7) Résultat
 
 RED-01 retrouve sa connectivité.
 DAI protège les IP DHCP et les IP statiques autorisées.
