@@ -25,7 +25,7 @@ RED-01 doit disposer d’une IP valide et joindre Internet.
 
 ---
 
-## 2) Affichage des baux DHCP
+## 2) Affichage des binding DHCP
 
 ```cli
 show ip dhcp binding
